@@ -35,9 +35,9 @@ Esimerkki kuvan lisäämisestä:
 
 ## Tietoja sovelluksesta
 
-**[Projektin nimi]** on verkkosovellus, joka ...
+**[Projektin nimi]** StudyTrack 2.0 on verkkosovellus, joka ...
 
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
+Auttaa seuraamaan tulevia sekä menneitä koulutehtäviä. Sovelluksessa voit lisätä, poistaa ja merkitä tehtäviä tehdyksi. Tehtäviä voi hakea nimen tai kategorian mukaan sekä voit seurata tilastoja tehtävien määrästä, valmiista sekä keskeneräisistä tehtävistä ja edistymisestä.
 
 ## Teknologiat
 
@@ -46,7 +46,9 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 - HTML – sivun rakenne
 - CSS – ulkoasu ja asettelu
 - JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-- localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
+- localStorage – tietojen tallentaminen selaimeen
+- jQuery - HTML-elementtien valitseminen, käsittely ja tapahtumien hallinta.
+- SweetAlert2 - Käyttäjälle näytettävät ilmoitus- ja vahvistusikkunat.
 
 ## Sovelluksen käyttö
 
@@ -54,7 +56,7 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 1. Avaa julkaistu sovellus yllä olevasta linkistä.
 2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
+3. Lisää, poista tai merkitse kohteita tehdyiksi. Voit myös hakea kohteita lisättyäsi niitä sekä suodattamaan niitä (all, active, completed).
 4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
 
 ## Sovelluksen käynnistäminen paikallisesti
@@ -69,7 +71,9 @@ Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
 
 Esimerkki kuvan lisäämisestä:
 
-![Kuvakaappaus sovelluksesta](img/screenshot.png)
+![Kuvakaappaus sovelluksesta](img/screenshot1.png)
+
+(img/screenshot2.png)
 
 ## Tunnetut virheet / puutteet
 
