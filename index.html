@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyTrack 2.0 - One task at a time</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Tuffy:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- External JavaScript libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Own JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="title">StudyTrack</h1>
+        <p class="slogan">One task at a time.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <h2>Your study overview</h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <span class="stat-icon">📚</span>
+                    <h3 id="total-tasks">0</h3>
+                    <p>Total tasks</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">✓</span>
+                    <h3 id="completed-tasks">0</h3>
+                    <p>Completed</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">⏳</span>
+                    <h3 id="remaining-tasks">0</h3>
+                    <p>Remaining</p>
+                </div>
+
+            </div>
+
+            <!-- Progress -->
+            <div class="progress-container">
+
+                <div class="progress-heading">
+                    <h3>Study progress</h3>
+                    <span id="progress-text">0%</span>
+                </div>
+
+                <progress id="progress-bar" value="0" max="100"></progress>
+
+                <p id="progress-description">Let's get started!</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Add task form -->
+        <section class="task-form-section">
+
+            <h2>Add a new task</h2>
+
+            <form id="task-form" novalidate>
+
+                <div class="form-group">
+                    <label for="task-input">Task name</label>
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What do you need to do?"
+                    >
+                    <small id="title-error" class="field-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="task-category">Category / Subject</label>
+                    <input
+                        type="text"
+                        id="task-category"
+                        placeholder="e.g. Mathematics"
+                    >
+                    <small id="category-error" class="field-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="task-deadline">Deadline</label>
+                    <input
+                        type="date"
+                        id="task-deadline"
+                    >
+                    <small id="deadline-error" class="field-error"></small>
+                </div>
+
+                <p id="error-message" class="error-message"></p>
+
+                <button type="submit" class="add-button">
+                    + Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Task list -->
+        <section class="task-list-section">
+
+            <div class="task-list-heading">
+                <h2>My tasks</h2>
+                <span id="items-left">0 tasks left</span>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <input
+                    type="search"
+                    id="task-search"
+                    placeholder="Search tasks or subjects..."
+                >
+            </div>
+
+            <!-- Filters -->
+            <div class="buttons">
+
+                <div class="filters">
+                    <button type="button" class="filter active" data-filter="all">
+                        All
+                    </button>
+
+                    <button type="button" class="filter" data-filter="active">
+                        Active
+                    </button>
+
+                    <button type="button" class="filter" data-filter="completed">
+                        Completed
+                    </button>
+                </div>
+
+                <button type="button" id="clear-completed">
+                    Clear completed
+                </button>
+
+            </div>
+
+            <!-- Tasks are added here with JavaScript -->
+            <ul id="task-list"></ul>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>StudyTrack 2.0 · One task at a time.</p>
+    </footer>
+
+</body>
+</html>
