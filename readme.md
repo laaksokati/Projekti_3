@@ -4,6 +4,10 @@
 
 ## Projektisuunnitelma
 
+Projektisuunnitelmana on kehittää aiemmin tehtyä StudyTrack -sovellusta uudeksi versioksi nimeltä StudyTrack 2.0.
+
+Tarkoituksena on parantaa sovelluksen ulkoasua ja lisätä uusia toiminnallisuuksia hyödyntämällä ulkoisia JavaScript-kirjastoja.
+
 ### Projektin idea
 
 Study Track 2.0 on paranneltu versio aiemmin tekemästäni sovelluksesta, jonka tarkoituksena on helpottaa koulutehtävien ja niiden määräaikojen seuraamista. Sovelluksessa käyttäjä voi lisätä tehtäviä, määrittää niille kategorian ja määräajan sekä seurata tehtävien valmistumista.
@@ -29,8 +33,8 @@ Esimerkki kuvan lisäämisestä:
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
+- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://laaksokati.github.io/Projekti_3/)
+- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/laaksokati/Projekti_3.git)
 - **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
 
 ## Tietoja sovelluksesta
@@ -73,22 +77,13 @@ Esimerkki kuvan lisäämisestä:
 
 ![Kuvakaappaus sovelluksesta](img/screenshot1.png)
 
-(img/screenshot2.png)
+![Kuvakaappaus sovelluksesta](img/screenshot2.png)
 
 ## Tunnetut virheet / puutteet
 
 Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
 
 Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
-
-## Työn jakautuminen
-
-*Täytä tämä osio vain, jos teit projektin parityönä.*
-
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
 
 ## Oma arvio ja oppimisen reflektointi
 
@@ -101,6 +96,7 @@ Pohdi työtäsi ja oppimisprosessiasi.
 - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
 - Oma arvio projektista: **xx/10 pistettä**
 
+Onnistuin sovelluksen suunnittelussa ja toteutuksessa. Sain tehtyä sovelluksen, jossa on useita erilaisia ominaisuuksia. Haastavinta oli JavaScriptin teko. Jos aikaa olisi enemmän, tekisin sovelluksesta visuaalisesti hienomman. JavaScriptistä opin erityisesti funktioiden, taulukoiden, tapahtumankäsittelyn ja localStoragen käyttöä. DOM-skriptauksesta opin, miten verkkosivun HTML-elementtejä voidaan valita, muokata ja luoda JavaScriptin avulla. Haluaisin oppia lisää JavaScriptistä. Antaisin 6/10
 ## Lähteet ja kiitokset
 
 Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
@@ -109,12 +105,9 @@ Jos käytit ChatGPT:tä, GitHub Copilotia tai muuta tekoälytyökalua, mainitse 
 
 - [Lähteen tai tutoriaalin nimi](https://example.com/)
 - [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
+- Käytetty tekoälytyökalu: ChatGPT
+  - Miten työkalua käytettiin: Toteutin projektin tekoälyn avustuksella antamalla sille edellisen tekemäni projektin. Antamani suunnitelman perusteella lisättiin ominaisuuksia ja muokattiin niitä, jotta ei tarvinnut tehdä kokonaan uutta projektia. Toisin sanoen JavaScript on isolta osin tekoälyn avustuksella tehty, osa muokkauksista html:ssä sekä css:ssä. Pyysin myös tekoälyä kommentoimaan koodin. 
 
   ## Lisenssi
 
 Tämä projekti on lisensoitu MIT-lisenssillä.
-
-Lisätietoa lisenssin lisäämisestä GitHub-projektiin:
-https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository
